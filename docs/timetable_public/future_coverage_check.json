@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-12-13T12:58:36.699976+08:00",
+  "source": "https://uts.timetablehub.com/local/sis/public/timetable/room.php",
+  "room_id": "R111@BLOCK 1 LEVEL 1 CIVIL ENGINEERING@UTS@CLASS",
+  "requested_from": "2026-12-13",
+  "requested_to": "2027-01-12",
+  "checks": [
+    {
+      "requested_week_start": "2026-12-07",
+      "requested_week_parameter": 1796590800,
+      "returned_week_start": "2026-12-14",
+      "returned_week_parameter": 1797195600,
+      "week_parameter_matches": false,
+      "timetable_text_sha256": "e2e13a3b5252ce11c8752183af93399da11d21e30b58e8e646e72e2a194f76f6"
+    },
+    {
+      "requested_week_start": "2026-12-14",
+      "requested_week_parameter": 1797195600,
+      "returned_week_start": "2026-12-14",
+      "returned_week_parameter": 1797195600,
+      "week_parameter_matches": true,
+      "timetable_text_sha256": "e2e13a3b5252ce11c8752183af93399da11d21e30b58e8e646e72e2a194f76f6"
+    },
+    {
+      "requested_week_start": "2026-12-21",
+      "requested_week_parameter": 1797800400,
+      "returned_week_start": "2026-12-14",
+      "returned_week_parameter": 1797195600,
+      "week_parameter_matches": false,
+      "timetable_text_sha256": "e2e13a3b5252ce11c8752183af93399da11d21e30b58e8e646e72e2a194f76f6"
+    },
+    {
+      "requested_week_start": "2026-12-28",
+      "requested_week_parameter": 1798405200,
+      "returned_week_start": "2026-12-14",
+      "returned_week_parameter": 1797195600,
+      "week_parameter_matches": false,
+      "timetable_text_sha256": "e2e13a3b5252ce11c8752183af93399da11d21e30b58e8e646e72e2a194f76f6"
+    },
+    {
+      "requested_week_start": "2027-01-04",
+      "requested_week_parameter": 1799010000,
+      "returned_week_start": "2026-12-14",
+      "returned_week_parameter": 1797195600,
+      "week_parameter_matches": false,
+      "timetable_text_sha256": "e2e13a3b5252ce11c8752183af93399da11d21e30b58e8e646e72e2a194f76f6"
+    },
+    {
+      "requested_week_start": "2027-01-11",
+      "requested_week_parameter": 1799614800,
+      "returned_week_start": "2026-12-14",
+      "returned_week_parameter": 1797195600,
+      "week_parameter_matches": false,
+      "timetable_text_sha256": "e2e13a3b5252ce11c8752183af93399da11d21e30b58e8e646e72e2a194f76f6"
+    }
+  ],
+  "coverage_extension_allowed": false,
+  "conclusion": "Public source does not expose verifiable per-date future sessions. A matching week parameter alone does not authorize extending coverage.",
+  "database_modified": false
+}

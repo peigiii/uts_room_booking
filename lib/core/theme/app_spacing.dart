@@ -1,0 +1,41 @@
+import 'package:flutter/material.dart';
+
+abstract final class AppSpacing {
+  static const illustrationStroke = 2.0;
+  static const zero = 0.0;
+  static const iconSmall = 18.0;
+  static const locationDotSize = 30.0;
+  static const xs = 4.0;
+  static const sm = 8.0;
+  static const md = 12.0;
+  static const lg = 16.0;
+  static const xl = 24.0;
+  static const screenMargin = 16.0;
+  static const buttonHeight = 52.0;
+  static const inputHeight = 48.0;
+  static const chipHeight = 36.0;
+  static const navHeight = 72.0;
+  static const homeCardHeight = 220.0;
+  static const roomSkeletonHeight = 120.0;
+  static const roomHeroHeight = 240.0;
+  static const mapPinWidth = 176.0;
+  static const mapSelectedPinWidth = 200.0;
+  static const imageSize = 72.0;
+  static const qrSize = 200.0;
+  static const authLogoSize = 64.0;
+  static const authLogoRadius = 18.0;
+  static const authLogoGlyph = 32.0;
+  static const disabledOpacity = 0.45;
+  static const profileAvatarRadius = 44.0;
+  static const slotHeight = 40.0;
+  static const dateWidth = 56.0;
+  static const dateHeight = 72.0;
+  static const ribbonHeight = 8.0;
+  static const screen = EdgeInsets.all(lg);
+  static const radius = 24.0;
+  static const buttonRadius = 28.0;
+  static const inputRadius = 18.0;
+  static const sheetRadius = 28.0;
+  static const dialogRadius = 28.0;
+  static const slotRadius = 18.0;
+}
