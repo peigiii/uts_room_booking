@@ -13,13 +13,13 @@
         <mxCell id="admin" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Administrator&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[Person]&lt;br/&gt;Reviews requests and manages rooms&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
           <mxGeometry x="650" y="100" width="470" height="160" as="geometry" />
         </mxCell>
-        <mxCell id="smartroom" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;UTS SmartRoom&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[Software system]&lt;br/&gt;Flutter Android app and React Web Admin&lt;br/&gt;Booking, reporting and administration&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+        <mxCell id="smartroom" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;UTS SmartRoom&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[Software system]&lt;br/&gt;Room booking and administration&lt;br/&gt;Mobile, web and project Edge Functions&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
           <mxGeometry x="340" y="430" width="500" height="225" as="geometry" />
         </mxCell>
         <mxCell id="maps" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;OpenStreetMap tile servers&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[External software system]&lt;br/&gt;Serves campus-map tiles&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
           <mxGeometry x="40" y="710" width="430" height="160" as="geometry" />
         </mxCell>
-        <mxCell id="supabase" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Supabase backend platform&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[External software system]&lt;br/&gt;Auth, REST/RPC, PostgreSQL, Storage&lt;br/&gt;Realtime and deployed Edge Functions&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+        <mxCell id="supabase" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Supabase platform&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[External software system]&lt;br/&gt;Managed account, data and file services&lt;br/&gt;Live updates and scheduled execution&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
           <mxGeometry x="340" y="980" width="500" height="225" as="geometry" />
         </mxCell>
         <mxCell id="gemini" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Google Gemini API&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[External software system]&lt;br/&gt;Optional request interpretation&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
@@ -34,7 +34,7 @@
         <mxCell id="edge2" source="admin" target="smartroom" value="Uses Web Admin" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.5;exitY=1;entryX=0.8;entryY=0;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge3" source="smartroom" target="maps" value="Loads tiles&lt;br/&gt;HTTPS" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0;exitY=0.6;entryX=0.535;entryY=0;">
+        <mxCell id="edge3" source="smartroom" target="maps" value="Loads map&lt;br/&gt;imagery" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0;exitY=0.6;entryX=0.535;entryY=0;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="270" y="565" />
@@ -42,19 +42,26 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge4" source="smartroom" target="supabase" value="Signs in; reads/writes data&lt;br/&gt;HTTPS/JWT + WebSocket" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.6;entryX=1;entryY=0.5;">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="edge4" source="smartroom" target="supabase" value="Stores / reads data&lt;br/&gt;Signs in users" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" source="smartroom" target="gemini" value="Interprets request&lt;br/&gt;(optional)" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=1;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0;exitY=0.4;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" x="0.4">
             <Array as="points">
-              <mxPoint x="970" y="565" />
-              <mxPoint x="970" y="1092.5" />
+              <mxPoint x="10" y="520" />
+              <mxPoint x="10" y="1470" />
             </Array>
+            <mxPoint x="170" y="0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge5" source="supabase" target="gemini" value="Requests interpretation&lt;br/&gt;HTTPS (optional)" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=1;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.2;exitY=1;entryX=0.65;entryY=0;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="edge6" source="supabase" target="timetable" value="Fetches timetable&lt;br/&gt;HTTPS (scheduled)" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.8;exitY=1;entryX=0.35;entryY=0;">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="edge6" source="smartroom" target="timetable" value="Reads class timetable&lt;br/&gt;(daily)" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.4;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="520" />
+              <mxPoint x="1150" y="1470" />
+            </Array>
+            <mxPoint x="-190" y="0" as="offset" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>

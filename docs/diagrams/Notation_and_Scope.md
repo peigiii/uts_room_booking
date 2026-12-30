@@ -11,6 +11,7 @@ At most three documents per booking is enforced by database logic, not a Crow’
 
 Architecture A is a C4 system-context diagram. Architecture B is a layered mobile component view,
 kept separate from the context abstraction. The backend platform groups its managed services.
+Project Edge Functions belong to UTS SmartRoom and run on Supabase.
 Basic-mode APKs do not invoke Gemini. The public timetable worker is deployed on the backend.
 
 Sources: supabase/migrations/*.sql, lib/main.dart, lib/data/cache/, lib/data/repositories/,
