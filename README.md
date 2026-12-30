@@ -17,6 +17,8 @@ Downloads: [Android APK](https://github.com/peigiii/uts_room_booking/releases/do
 
 The Web Admin includes bookings, rooms, facilities, users, room reports, timetable status and dashboard CSV export. It does not include editors for maintenance blocks or booking rules, or a broadcast-notification composer.
 
+For course assessment, the teacher test-account login details are provided in Appendix A, item III, of the submitted report.
+
 ## Project structure
 
 | Directory | Contents |
