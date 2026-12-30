@@ -1,0 +1,32 @@
+{
+  "verified_at": "2026-12-10",
+  "source": "https://uts.timetablehub.com/local/sis/public/timetable/room.php",
+  "semester": "2026/27SEP",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "rooms_parsed": 33,
+  "records": 619,
+  "fields_compared": [
+    "room_id",
+    "day_of_week",
+    "start_minute",
+    "end_minute",
+    "course_code",
+    "group_code"
+  ],
+  "added_records": 1,
+  "removed_records": 1,
+  "method": "Public guest session; all 33 room pages fetched sequentially with a 1.5 second minimum pause. Exact multiset comparison; staff labels excluded.",
+  "limitations": "Selected week only. No evidence of per-session recurrence or later-week validity. Overlapping semesters excluded.",
+  "correction_applied": {
+    "room": "BUSINESS MANAGEMENT ROOM",
+    "weekday": "Thursday",
+    "course": "MTM 3373",
+    "group": "G01",
+    "previous": "17:00-20:00",
+    "verified": "15:00-18:00"
+  },
+  "deployed": true,
+  "verified_content_hash": "d6fff56d1511baa83b8f55d311100e4a",
+  "hash_method": "MD5 of sorted room_id|day_of_week|start_minute|end_minute|course_code|group_code lines, joined with LF; identical across live database and fresh download"
+}

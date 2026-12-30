@@ -1,0 +1,9 @@
+{
+  "name": "smartroom-database-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Development dependencies for isolated PostgreSQL regression tests",
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "asset": "assets/campus/campus-courtyard.webp",
+    "source_page": "https://cir-uts.my/",
+    "source_image": "https://cir-uts.my/wp-content/uploads/2024/03/DSC03186-1.jpg",
+    "original_sha256": "e577c36a73b3a2dff943c58f7d82f5ea9599d793bc690c7f8873d0268c90ca66",
+    "asset_sha256": "a1a7bfe04f13cf354d282fecb4441ac65b5745c89639c5a3e75b194661ab0e12",
+    "size": 257016
+  },
+  {
+    "asset": "assets/campus/campus-walkway.webp",
+    "source_page": "https://cir-uts.my/",
+    "source_image": "https://cir-uts.my/wp-content/uploads/2024/03/DSC04637-2.jpg",
+    "original_sha256": "c4a6e312a1734866bac9801aa30576d960755d57217fe250a245923f7d009048",
+    "asset_sha256": "47d36a7aad1cf144cbd9feffaeac4904f4c8b670a6e74c4c370d21d271631317",
+    "size": 166140
+  },
+  {
+    "asset": "assets/campus/study-area.webp",
+    "source_page": "https://cir-uts.my/",
+    "source_image": "https://cir-uts.my/wp-content/uploads/2024/03/DSC02432-2.jpg",
+    "original_sha256": "54eff690ccd47eace13845a2e8f0e4c14d039f48daac6fbad4bb4f613d97913d",
+    "asset_sha256": "1320db7ae12856af34347d3d375aa8d6d4f971fa35d804f06e1cf7bb3a39f518",
+    "size": 115304
+  },
+  {
+    "asset": "assets/campus/lecture-theatre-wide.webp",
+    "source_page": "https://cir-uts.my/campus-facilities/",
+    "source_image": "https://cir-uts.my/wp-content/uploads/2024/03/10001-2.jpg",
+    "original_sha256": "26725966af8bc83786907c034687f1e0178ec416843f536f956eb1754c603e23",
+    "asset_sha256": "69a35dbaa4e5768eef7562d7654b30db95f5f8a29cdbbb35ab56697b5c1fa0a0",
+    "size": 113478
+  },
+  {
+    "asset": "assets/campus/lecture-theatre.webp",
+    "source_page": "https://cir-uts.my/campus-facilities/",
+    "source_image": "https://cir-uts.my/wp-content/uploads/2024/03/DSC02137-1024x683.jpg",
+    "original_sha256": "2b0cce1a077f29437cf21013a6940c7fdae0fce459bc101d086c1c1e15d9c9f3",
+    "asset_sha256": "235ea48ece855a115a2f9bfdc234b4bcda7c11bbff513622be75b85b4dccc647",
+    "size": 89938
+  }
+]

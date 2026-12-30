@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "aef6a6d5dd94c87418a0126f",
+  "semester": "2026/27SEP",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "timezone": "Asia/Kuching",
+  "source_week_parameter": 1796590800,
+  "include_overlapping_semesters": false,
+  "department_filter": "",
+  "empty_rooms_only": false,
+  "window_start": "08:00",
+  "window_end": "23:00",
+  "slot_minutes": 30,
+  "room_count": 33,
+  "physical_room_count": 33,
+  "parsed_room_count": 33,
+  "schedule_count": 619,
+  "source_sha256": "aef6a6d5dd94c87418a0126fc837bb3cf4e0419a82204c37ca577b4687dfda1d",
+  "source_filename": "UTS_room_timetable.json",
+  "calendar_date_interpretation": "Dates are assigned from the week selector and weekday labels; actual per-session recurrence/validity is not present in the export."
+}

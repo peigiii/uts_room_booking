@@ -1,0 +1,8 @@
+# Authentication is checked against Auth /user inside the function. This also
+# supports projects using asymmetric JWT signing keys.
+[functions.room-assistant]
+verify_jwt = false
+
+# Private scheduler token is checked by the service-only claim RPC before fetching.
+[functions.timetable-sync]
+verify_jwt = false
