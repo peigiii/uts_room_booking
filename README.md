@@ -4,7 +4,7 @@ UTS SmartRoom is a campus room-booking project for CSS3344. Students and lecture
 
 Web Admin: https://peigiii.github.io/uts_room_booking/
 
-Downloads: [Android APK](https://github.com/peigiii/uts_room_booking/releases/download/v1.0.1/UTS-SmartRoom-1.0.1.apk) and [User Manual](https://github.com/peigiii/uts_room_booking/releases/download/v1.0.1/UTS_SmartRoom_User_Manual.pdf).
+Downloads: [Android APK](https://github.com/peigiii/uts_room_booking/releases/download/v1.0.1/UTS-SmartRoom-1.0.1.apk), [User Manual](https://github.com/peigiii/uts_room_booking/releases/download/v1.0.1/UTS_SmartRoom_User_Manual.pdf) and [HD screenshots](https://github.com/peigiii/uts_room_booking/releases/download/v1.0.1/HD_Screenshots.zip).
 
 ## Features
 
