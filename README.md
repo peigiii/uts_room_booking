@@ -135,3 +135,5 @@ From `web_admin`, run `npm run typecheck` and `npm run build`. The database test
 - [UI styles and shared components](docs/DESIGN_SYSTEM.md)
 - [Photo sources](docs/CAMPUS_PHOTOS.md)
 - [Source packaging and configuration](docs/SOURCE_RELEASE.md)
+
+Editable architecture and database views are in [docs/diagrams](docs/diagrams/Notation_and_Scope.md). The ERDs use Crow’s Foot notation and are checked against the SQL migrations.

@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ERD_B_Rooms">
+    <mxGraphModel dx="1180" dy="1510" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1180" pageHeight="1510" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Room catalogue and reporting: Crow’s Foot notation" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;text;strokeColor=none;fillColor=none;fontSize=30;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="0" width="1100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="buildings" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;buildings&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  id : uuid&lt;br/&gt;UK  name : text&lt;br/&gt;lat, lng : double precision&lt;br/&gt;is_active : boolean&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="470" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="facilities" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;facilities&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  id : uuid&lt;br/&gt;UK  name : text&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="650" y="90" width="470" height="151" as="geometry" />
+        </mxCell>
+        <mxCell id="rooms" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;rooms&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  id : text&lt;br/&gt;FK  building_id : uuid&lt;br/&gt;name, type : text&lt;br/&gt;capacity : integer&lt;br/&gt;is_active : boolean&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="40" y="455" width="470" height="263" as="geometry" />
+        </mxCell>
+        <mxCell id="rf" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;room_facilities&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK, FK  room_id : text&lt;br/&gt;PK, FK  facility_id : uuid&lt;br/&gt;PK = (room_id, facility_id)&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="650" y="455" width="470" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="blocks" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;room_blocks&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK, FK  room_id : text&lt;br/&gt;PK  start_time : timestamptz&lt;br/&gt;PK  end_time : timestamptz&lt;br/&gt;reason : text&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="40" y="925" width="470" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="reports" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;room_reports&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  id : uuid&lt;br/&gt;FK  room_id : text&lt;br/&gt;FK  user_id : uuid&lt;br/&gt;category : text; status : report_status&lt;br/&gt;description, resolution_note : text&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="650" y="850" width="470" height="263" as="geometry" />
+        </mxCell>
+        <mxCell id="profiles" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;profiles&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK, FK  id : uuid&lt;br/&gt;full_name : text&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="650" y="1265" width="470" height="151" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;booking_rules&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  key : text&lt;br/&gt;value : jsonb&lt;br/&gt;Configuration; no foreign keys&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1265" width="470" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" source="buildings" target="rooms" value="" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;dashed=1;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.45;exitY=1;entryX=0.45;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" source="rooms" target="rf" value="" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.35;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" source="facilities" target="rf" value="" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.55;exitY=1;entryX=0.55;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" source="rooms" target="blocks" value="" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.4;exitY=1;entryX=0.4;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" source="rooms" target="reports" value="" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;dashed=1;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.75;entryX=0;entryY=0.45;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="652.25" />
+              <mxPoint x="580" y="968.35" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" source="profiles" target="reports" value="" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;dashed=1;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.65;exitY=0;entryX=0.65;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Architecture_B_Mobile">
+    <mxGraphModel dx="1180" dy="1500" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1180" pageHeight="1500" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Flutter Android app: layered component view" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;text;strokeColor=none;fillColor=none;fontSize=30;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="0" width="1100" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Screens and shared widgets&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[Presentation component]&lt;br/&gt;Displays state; collects user actions&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="470" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="state" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;BLoCs and Cubits&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[State-management component]&lt;br/&gt;Handles events; emits feature states&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="455" width="470" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="cache" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Cached repositories&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[Data-access component]&lt;br/&gt;CacheContext + cache decorators&lt;br/&gt;Implements repository interfaces&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="850" width="470" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="remote" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Supabase repositories&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[Remote data-access component]&lt;br/&gt;Implements repository interfaces&lt;br/&gt;Auth / data / files / Realtime&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="650" y="850" width="470" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="sqlite" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Local SQLite cache&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[Embedded data store]&lt;br/&gt;AppCache (sqflite)&lt;br/&gt;Account-scoped saved records&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1280" width="470" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="backend" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Supabase backend&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[External system]&lt;br/&gt;RLS and database constraints&lt;br/&gt;Server records remain authoritative&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="650" y="1280" width="470" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="device" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;Device / platform services&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;[Platform adapters]&lt;br/&gt;Location and map tiles&lt;br/&gt;Camera/files and local notifications&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;rounded=0;fontSize=27;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="650" y="100" width="470" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" source="ui" target="state" value="Events / actions" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.35;exitY=1;entryX=0.35;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" source="state" target="ui" value="Emits states / streams" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=open;startFill=0;endFill=0;dashed=1;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="565" y="540" />
+              <mxPoint x="565" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" source="state" target="cache" value="Repository calls" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.4;exitY=1;entryX=0.4;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" source="cache" target="remote" value="Calls" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.3;entryX=0;entryY=0.3;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" source="remote" target="cache" value="Updates" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=open;startFill=0;endFill=0;dashed=1;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0;exitY=0.8;entryX=1;entryY=0.8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" source="cache" target="sqlite" value="Reads / replaces snapshots&lt;br/&gt;SQLite (in process)" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.4;exitY=1;entryX=0.4;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" source="remote" target="backend" value="HTTPS + JWT&lt;br/&gt;WebSocket" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.55;exitY=1;entryX=0.55;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" source="ui" target="device" value="Plugins" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.25;entryX=0;entryY=0.25;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" source="state" target="device" value="Services" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=none;endArrow=block;startFill=0;endFill=1;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.75;entryX=0;entryY=0.9;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="575" />
+              <mxPoint x="610" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

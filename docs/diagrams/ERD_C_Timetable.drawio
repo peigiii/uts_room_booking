@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ERD_C_Timetable">
+    <mxGraphModel dx="1180" dy="1490" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1180" pageHeight="1490" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Timetable and synchronization: Crow’s Foot notation" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;text;strokeColor=none;fillColor=none;fontSize=30;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="0" width="1100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="rooms" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;rooms&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  id : text&lt;br/&gt;name : text; is_active : boolean&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="470" height="151" as="geometry" />
+        </mxCell>
+        <mxCell id="tr" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;timetable_rooms&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK, FK  room_id : text&lt;br/&gt;UK  source_room_id : text&lt;br/&gt;snapshot_id, location : text&lt;br/&gt;coverage_status : text&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="650" y="100" width="470" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="ts" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;timetable_schedules&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  schedule_id : text&lt;br/&gt;FK  room_id : text&lt;br/&gt;day_of_week : integer&lt;br/&gt;start_minute, end_minute : integer&lt;br/&gt;course_code, group_code : text&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="650" y="580" width="470" height="263" as="geometry" />
+        </mxCell>
+        <mxCell id="settings" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;timetable_settings&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  id : boolean (singleton)&lt;br/&gt;metadata : jsonb&lt;br/&gt;valid_from, valid_to : date&lt;br/&gt;Configuration; no foreign keys&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="40" y="580" width="470" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="runs" value="&lt;div style=&quot;font-size:29px;font-weight:bold;border-bottom:2px solid black;padding:10px 12px;&quot;&gt;app_private.timetable_sync_runs&lt;/div&gt;&lt;div style=&quot;font-size:27px;line-height:37px;padding:9px 12px;&quot;&gt;PK  id : uuid; UK  day : date&lt;br/&gt;status, semester : text&lt;br/&gt;results : jsonb&lt;br/&gt;lease_id : uuid; lease_until : timestamptz&lt;br/&gt;Private staging/history; no FKs&lt;/div&gt;" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;shape=rectangle;align=left;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="650" y="1080" width="470" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="The three views repeat rooms/profiles for readability; they are not separate tables.&lt;br/&gt;The timetable settings and synchronization history are not linked by invented FKs.&lt;br/&gt;Data shown inside JSON metadata is not modelled as additional SQL columns." vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;text;strokeColor=none;fillColor=none;fontSize=26;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="1100" width="530" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" source="rooms" target="tr" value="" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=ERmandOne;endArrow=ERzeroToOne;startFill=0;endFill=0;dashed=0;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=1;exitY=0.5;entryX=0;entryY=0.35;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" source="tr" target="ts" value="" edge="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;fontSize=23;startSize=20;endSize=20;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;dashed=1;whiteSpace=nowrap;sourcePerimeterSpacing=14;targetPerimeterSpacing=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
