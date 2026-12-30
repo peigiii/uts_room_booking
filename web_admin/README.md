@@ -4,6 +4,8 @@ React, TypeScript and Vite interface for reviewing bookings and managing rooms, 
 
 The site uses the signed-in administrator's session and a Supabase publishable key. Database RLS enforces access. Maintenance-block editing, booking-rule editing and broadcast notifications are not included.
 
+Hosted site: https://peigiii.github.io/uts_room_booking/
+
 ## Local setup
 
 Use Node.js 20.19+ or 22.12+. From the repository root:
@@ -46,3 +48,7 @@ Dates are displayed in Asia/Kuala_Lumpur. Booking documents use 60-second signed
 Room utilisation uses approved and completed booking time over the last seven days, divided by active-room count multiplied by 24 hours and seven days. It measures the configured 24-hour capacity, not campus opening hours.
 
 Building counts include pending, approved and completed bookings from the start of the current month through today. Requested and approved chart series are grouped by request date; the approved series also includes completed bookings.
+
+## GitHub Pages build
+
+Run `npm run build:pages` with the public Supabase settings in `.env`. This build uses `/uts_room_booking/` as its asset base and hash routing so refreshing a page works on GitHub Pages. Publish the contents of `dist/` to the `gh-pages` branch, with an empty `.nojekyll` file. The repository Pages source is that branch at its root. Keep the default `npm run build` for Vercel, Netlify or local previews.

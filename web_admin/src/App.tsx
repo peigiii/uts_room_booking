@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
+import { BrowserRouter, HashRouter, Navigate, Route, Routes } from 'react-router'
 import { AuthProvider, useAuth } from './auth'
 import Layout from './components/Layout'
 import Login from './Login'
@@ -29,10 +29,12 @@ function Guard({ children }: { children: ReactNode }) {
     <Navigate to="/login" replace />
   )
 }
+const Router = import.meta.env.MODE === 'pages' ? HashRouter : BrowserRouter
+
 export default function App() {
   return (
     <ToastProvider>
-      <BrowserRouter>
+      <Router>
         <AuthProvider>
           <Routes>
             <Route path="/login" element={<Login />} />
@@ -88,7 +90,7 @@ export default function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </AuthProvider>
-      </BrowserRouter>
+      </Router>
     </ToastProvider>
   )
 }

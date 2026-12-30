@@ -2,6 +2,10 @@
 
 UTS SmartRoom is a campus room-booking project for CSS3344. Students and lecturers use the Flutter Android app to find rooms and submit booking requests. Administrators review requests and manage rooms through the React web app. Both clients connect to Supabase.
 
+Web Admin: https://peigiii.github.io/uts_room_booking/
+
+Downloads: [Android APK](https://github.com/peigiii/uts_room_booking/releases/download/v1.0.1/UTS-SmartRoom-1.0.1.apk) and [User Manual](https://github.com/peigiii/uts_room_booking/releases/download/v1.0.1/UTS_SmartRoom_User_Manual.pdf).
+
 ## Features
 
 - Search by date, time, capacity and facilities, or find rooms near your location.
@@ -100,7 +104,7 @@ Copy-Item .env.example .env
 
 Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env`, then run `npm run dev`.
 
-For hosting, use `web_admin` as the project root, `npm run build` as the build command and `dist` as the output directory. Add the same environment variables in the hosting dashboard. Routing files for Vercel and Netlify are included. A public deployment URL is not listed in this repository. See [Web Admin setup](web_admin/README.md) for details.
+For hosting, use `web_admin` as the project root, `npm run build` as the build command and `dist` as the output directory. Add the same environment variables in the hosting dashboard. Routing files for Vercel and Netlify are included. The hosted site is https://peigiii.github.io/uts_room_booking/. See [Web Admin setup](web_admin/README.md) for details.
 
 ## Tests
 
